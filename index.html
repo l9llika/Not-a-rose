@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НЕ:РОЗЫ — идеальный подарок на каждый день</title>
+  <meta name="description" content="«НЕ:РОЗЫ» — современный дизайн, аромат и красота цветов из шелкового мыла. Букеты в крафт-боксах с доставкой по Краснодару, России и СНГ.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Первый экран -->
+  <header class="hero">
+    <i class="blob" style="--c:#ff4d5e;--s:520px;--x:32%;--y:-220px" aria-hidden="true"></i>
+    <i class="blob" style="--c:#ff7a29;--s:460px;--x:-160px;--y:120px" aria-hidden="true"></i>
+    <i class="blob" style="--c:#22c55e;--s:420px;--x:88%;--y:8%" aria-hidden="true"></i>
+    <i class="blob" style="--c:#3b82f6;--s:420px;--x:70%;--y:64%" aria-hidden="true"></i>
+    <i class="blob" style="--c:#facc15;--s:380px;--x:92%;--y:46%" aria-hidden="true"></i>
+    <i class="blob" style="--c:#a855f7;--s:520px;--x:24%;--y:88%" aria-hidden="true"></i>
+    <i class="blob" style="--c:#22d3ee;--s:360px;--x:-6%;--y:76%" aria-hidden="true"></i>
+
+    <div class="hero__card">
+      <div class="header">
+        <a class="header__logo" href="#top" aria-label="НЕ:РОЗЫ — на главную">
+          <img src="assets/img/logo-white.png" alt="НЕ:РОЗЫ" width="150" height="99">
+        </a>
+        <span class="header__city">Краснодар <span class="header__city-arrow" aria-hidden="true">▾</span></span>
+        <nav class="header__nav" aria-label="Основная навигация">
+          <a href="#delivery">Доставка</a>
+          <a href="#payment">Оплата</a>
+        </nav>
+        <button class="header__order" type="button" data-open-modal>Заказать</button>
+        <a class="header__lux" href="#line-luxary">LUXARY</a>
+        <a class="header__cart" href="#catalog" aria-label="Корзина, перейти к каталогу">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+            <path d="M3 3h2l2.4 12.2A2 2 0 0 0 9.4 17h8.4a2 2 0 0 0 2-1.6L21.5 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20.5" r="1.4" fill="currentColor"/>
+            <circle cx="17" cy="20.5" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="header__cart-count" data-cart-count>0</span>
+        </a>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <a href="#delivery">Доставка</a>
+        <a href="#payment">Оплата</a>
+        <a href="#line-luxary">LUXARY</a>
+        <button type="button" data-open-modal>Заказать</button>
+      </div>
+
+      <div class="hero__body">
+        <div class="hero__collage" aria-hidden="true">
+          <div class="hero-card" style="--r:11deg;--cx:6%;--cy:2%"><img src="assets/img/products/golubaya-luna.jpg" alt=""></div>
+          <div class="hero-card" style="--r:-13deg;--cx:56%;--cy:0%"><img src="assets/img/products/fioletoviy.jpg" alt=""></div>
+          <div class="hero-card" style="--r:-15deg;--cx:-3%;--cy:42%"><img src="assets/img/products/nezhny-rozoviy.jpg" alt=""></div>
+          <div class="hero-card" style="--r:13deg;--cx:68%;--cy:38%"><img src="assets/img/products/goluboy.jpg" alt=""></div>
+          <div class="hero-card" style="--r:8deg;--cx:30%;--cy:66%"><img src="assets/img/products/biruza-zheltaya.jpg" alt=""></div>
+          <span class="hero__sticker">😍 Красотааа!</span>
+        </div>
+
+        <div class="hero__content">
+          <h1>Идеальный подарок<br>на каждый день</h1>
+          <p class="hero__text">«НЕ:РОЗЫ» — Современный дизайн, аромат и красота цветов из шелкового мыла. Подойдут абсолютно для любого интерьера</p>
+          <div class="hero__actions">
+            <a class="btn btn--blue" href="#catalog">Выбрать готовый букет</a>
+            <button class="btn btn--pink" type="button" aria-describedby="devNote">Собрать самостоятельно в конструкторе</button>
+            <p class="hero__dev" id="devNote">В разработке 😂</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Из чего состоит букет -->
+    <section class="compose" id="bouquet">
+      <i class="blob" style="--c:#a855f7;--s:420px;--x:34%;--y:-40%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#ff7a29;--s:560px;--x:78%;--y:18%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#ec008c;--s:480px;--x:88%;--y:52%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#3b82f6;--s:300px;--x:66%;--y:-12%" aria-hidden="true"></i>
+
+      <div class="container">
+        <div class="compose__head">
+          <h2>Из чего состоит букет?</h2>
+          <div class="total-badge" aria-live="polite">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+              <path d="M3 3h2l2.4 12.2A2 2 0 0 0 9.4 17h8.4a2 2 0 0 0 2-1.6L21.5 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="10" cy="20.5" r="1.4" fill="currentColor"/>
+              <circle cx="17" cy="20.5" r="1.4" fill="currentColor"/>
+            </svg>
+            <span class="total-badge__count" data-cart-count>0</span>
+            <span class="total-badge__sum" data-cart-sum>0 ₽</span>
+          </div>
+        </div>
+
+        <div class="compose__grid">
+          <div class="compose__photo">
+            <img src="assets/img/bouquet-main.jpg" alt="Букет из мыльных роз в белом крафт-боксе с золотым логотипом НЕ:РОЗЫ" loading="lazy">
+          </div>
+
+          <ul class="compose__features">
+            <li class="feature">
+              <h3>Не банальные розы</h3>
+              <p>На ваш выбор мы соберем букет из 13, 21 или 51 розы из шелкового мыла, пропитанные цветочным экстрактом</p>
+            </li>
+            <li class="feature">
+              <h3>Крафт-бокс</h3>
+              <p>Эксклюзивные боксы разработанные по нашим стандартам. На Ваш выбор десятки разнообразных цветовых решений</p>
+            </li>
+            <li class="feature">
+              <h3>Брендирование</h3>
+              <p>Золотое* тиснение логотипа — как украшение завершенной композиции</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Доставка и оплата -->
+    <section class="delivery" id="delivery">
+      <i class="blob" style="--c:#84cc16;--s:460px;--x:6%;--y:42%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#22d3ee;--s:420px;--x:80%;--y:66%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#a855f7;--s:380px;--x:-10%;--y:80%" aria-hidden="true"></i>
+
+      <div class="container">
+        <h2>Доставка и оплата</h2>
+        <div class="delivery__grid">
+          <div class="delivery__img">
+            <img src="assets/img/bank-card.png" alt="Банковская карта Сбер" loading="lazy">
+          </div>
+          <div class="delivery__text">
+            <h3>Доставка по Краснодару:</h3>
+            <p>Самовывоз — Бесплатно<br>
+              +200₽ — доставка по городу<br>
+              +100₽ — доставка к назначенному времени (±10мин)<br>
+              +100₽ — за срочность (в течение часа после заказа)<br>
+              +200₽ — за пределами города (до 10км)</p>
+
+            <h3>Доставка по России и СНГ:</h3>
+            <p>Доставка в другие регионы России или в СНГ осуществляется крупнейшими маркетплейсами России. Заказ необходимо оформить в нашем магазине на маркетплейсах
+              <a href="https://www.wildberries.ru" target="_blank" rel="noopener">Wildberries</a>,
+              <a href="https://market.yandex.ru" target="_blank" rel="noopener">Яндекс Маркет</a> или
+              <a href="https://www.ozon.ru" target="_blank" rel="noopener">OZON</a></p>
+
+            <h3 id="payment">Оплата при доставке по Краснодару:</h3>
+            <p>Оплата букетов и доставки осуществляется курьеру после получения. В случае, если получатель отличается от заказчика, оплату необходимо произвести заранее в полном объеме на карту Сбер. Реквизиты для оплаты вышлет оператор после оформления заказа</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="catalog" id="catalog">
+      <i class="blob" style="--c:#ec008c;--s:520px;--x:-12%;--y:12%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#facc15;--s:380px;--x:2%;--y:38%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#22c55e;--s:520px;--x:82%;--y:26%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#3b82f6;--s:420px;--x:88%;--y:6%" aria-hidden="true"></i>
+      <i class="blob" style="--c:#facc15;--s:460px;--x:-8%;--y:74%" aria-hidden="true"></i>
+
+      <div class="container">
+        <h2>Какой букет нам собрать для&nbsp;Вас?</h2>
+
+        <!-- ELEGANCE -->
+        <div class="line line--right">
+          <div class="line__badge">
+            <small>Букеты из линейки</small>
+            <b>ELEGANCE</b>
+          </div>
+          <div class="line__grid">
+            <article class="product" data-price="1290" data-name="Весенний">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/vesenniy.jpg" alt="Букет «Весенний» — жёлтые и оранжевые розы в белом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Весенний» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--sale">1290₽</div>
+              <h3 class="product__name">Весенний</h3>
+            </article>
+
+            <article class="product selected" data-price="1690" data-name="Нежный розовый">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/nezhny-rozoviy.jpg" alt="Букет «Нежный розовый» — розовые и белые розы в розовом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Нежный розовый» в заказ"></button>
+                <div class="product__qty">
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Нежный розовый</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Голубая луна">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/golubaya-luna.jpg" alt="Букет «Голубая луна» — голубые и белые розы в белом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Голубая луна» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Голубая луна</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Фиолетовый">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/fioletoviy.jpg" alt="Букет «Фиолетовый» — фиолетовые розы в лавандовом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Фиолетовый» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Фиолетовый</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Голубой">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/goluboy.jpg" alt="Букет «Голубой» — голубые розы в голубом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Голубой» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Голубой</h3>
+            </article>
+          </div>
+        </div>
+
+        <!-- COLORIST -->
+        <div class="line line--left">
+          <div class="line__badge">
+            <small>Букеты из линейки</small>
+            <b>COLORIST</b>
+          </div>
+          <div class="line__grid">
+            <article class="product" data-price="1690" data-name="Синий">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/siniy.jpg" alt="Букет «Синий» — синие розы в синем боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Синий» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Синий</h3>
+            </article>
+
+            <article class="product selected" data-price="1290" data-name="Розовый яд">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/rozoviy-yad.jpg" alt="Букет «Розовый яд» — розовые розы в ярко-розовом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Розовый яд» в заказ"></button>
+                <div class="product__qty">
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--sale">1290₽</div>
+              <h3 class="product__name">Розовый яд</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Осенний">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/osenniy.jpg" alt="Букет «Осенний» — жёлтые и персиковые розы в жёлтом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Осенний» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Осенний</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Шоколад">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/shokolad.jpg" alt="Букет «Шоколад» — фиолетовые розы в зелёном боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Шоколад» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Шоколад</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Вишня">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/vishnya.jpg" alt="Букет «Вишня» — красные и розовые розы в красном боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Вишня» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Вишня</h3>
+            </article>
+          </div>
+        </div>
+
+        <!-- NATURAL -->
+        <div class="line line--right">
+          <div class="line__badge">
+            <small>Букеты из линейки</small>
+            <b>NATURAL</b>
+          </div>
+          <div class="line__grid">
+            <article class="product" data-price="1690" data-name="Не шоколад">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/ne-shokolad.jpg" alt="Букет «Не шоколад» — бордовые и белые розы в бежевом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Не шоколад» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Не шоколад</h3>
+            </article>
+
+            <article class="product selected" data-price="1690" data-name="Фиолетовый сад">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/fioletoviy-sad.jpg" alt="Букет «Фиолетовый сад» — фиолетовые и зелёные розы в сиреневом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Фиолетовый сад» в заказ"></button>
+                <div class="product__qty">
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Фиолетовый сад</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Розовая пастэль">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/rozovaya-pastel.jpg" alt="Букет «Розовая пастэль» — персиковые розы в розовом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Розовая пастэль» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Розовая пастэль</h3>
+            </article>
+
+            <article class="product" data-price="1290" data-name="Фисташка">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/fistashka.jpg" alt="Букет «Фисташка» — розовые розы в сиреневом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Фисташка» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--sale">1290₽</div>
+              <h3 class="product__name">Фисташка</h3>
+            </article>
+
+            <article class="product" data-price="1690" data-name="Бирюза желтая">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/biruza-zheltaya.jpg" alt="Букет «Бирюза желтая» — жёлтые и белые розы в бирюзовом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Бирюза желтая» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price">1690₽</div>
+              <h3 class="product__name">Бирюза желтая</h3>
+            </article>
+          </div>
+        </div>
+
+        <!-- LUXARY -->
+        <div class="line line--left" id="line-luxary">
+          <div class="line__badge line__badge--gold">
+            <small>Только для избранных</small>
+            <b>LUXARY</b>
+          </div>
+          <div class="line__grid">
+            <article class="product" data-price="2300" data-name="Дикая вишня">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/dikaya-vishnya.jpg" alt="Букет «Дикая вишня» — красные розы в чёрном боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Дикая вишня» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--sale">2300₽</div>
+              <h3 class="product__name">Дикая вишня</h3>
+            </article>
+
+            <article class="product selected" data-price="2990" data-name="АМG">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/amg.jpg" alt="Букет «АМG» — чёрные и белые розы в серебристом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «АМG» в заказ"></button>
+                <div class="product__qty">
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--lux">2990₽</div>
+              <h3 class="product__name">АМG</h3>
+            </article>
+
+            <article class="product" data-price="2990" data-name="Дикая голубая луна">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/dikaya-golubaya-luna.jpg" alt="Букет «Дикая голубая луна» — голубые и белые розы в чёрном боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Дикая голубая луна» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--lux">2990₽</div>
+              <h3 class="product__name">Дикая голубая луна</h3>
+            </article>
+
+            <article class="product" data-price="2990" data-name="Девственница">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/devstvennitsa.jpg" alt="Букет «Девственница» — красные и белые розы в белом боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Девственница» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--lux">2990₽</div>
+              <h3 class="product__name">Девственница</h3>
+            </article>
+
+            <article class="product" data-price="2990" data-name="Дикая красная луна">
+              <div class="product__imgwrap">
+                <img src="assets/img/products/dikaya-krasnaya-luna.jpg" alt="Букет «Дикая красная луна» — красные и белые розы в чёрном боксе" loading="lazy">
+                <button class="product__check" type="button" aria-label="Добавить букет «Дикая красная луна» в заказ"></button>
+                <div class="product__qty" hidden>
+                  <button type="button" data-step="-1" aria-label="Уменьшить количество">−</button>
+                  <span>1</span>
+                  <button type="button" data-step="1" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+              <div class="product__price product__price--lux">2990₽</div>
+              <h3 class="product__name">Дикая красная луна</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo" role="img" aria-label="НЕ:РОЗЫ"></div>
+          <p class="footer__small">Сделано с ❤️ в Краснодаре<br>
+            © 2021 «НЕ:РОЗЫ» ОГРН 1147746136713 ИНН 7731465565 ИП Ванярхин М.А.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#delivery">Доставка</a>
+          <a href="#payment">Оплата</a>
+          <a href="#catalog">Корзина</a>
+        </nav>
+        <nav class="footer__nav" aria-label="Дополнительные ссылки">
+          <a href="#contacts">Вакансии</a>
+          <a href="#contacts">Отзывы</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+        <div class="footer__info">
+          <h4>ГРАФИК РАБОТЫ</h4>
+          <p>Контакт-центр — с 08:00 до 22:00 без выходных. Оформление заявок на сайте и их исполнение происходит круглосуточно.</p>
+          <h4>КОНТАКТЫ</h4>
+          <p>350000, город Краснодар, улица Артюшкова дом 5<br>
+            Номер контактного центра <a class="footer__phone" href="tel:+79385480587">+7 (938) 548-05-87</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно заказа -->
+  <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h3 id="orderModalTitle">Заказать букет</h3>
+      <p class="modal__text">Оставьте контакты — оператор свяжется с вами для оформления заказа.</p>
+      <form class="order-form" id="orderForm">
+        <label class="order-form__field">Ваше имя
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="order-form__field">Телефон
+          <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required>
+        </label>
+        <button class="order-form__submit" type="submit">Отправить заявку</button>
+      </form>
+      <p class="modal__success" hidden>Спасибо! Заявка отправлена. Мы свяжемся с вами.</p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
